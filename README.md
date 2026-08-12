@@ -1,6 +1,7 @@
 # 🔭 About Me
 
 Junior Software Engineer with commercial experience. I have great knowledge in backend development on Python and C++. 
+Contacts: a.derimedved@yandex.ru
 
 # ⚡ Key Points
 
