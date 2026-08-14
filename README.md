@@ -23,6 +23,6 @@ Contacts: a.derimedved@yandex.ru
 
 # ✨ My Projects 
 * [Agnent from multi-agent system (preprocessing and analysis)](https://github.com/JustLater/prep_and_agent_tools)
-* [Converting from md to PDF, using]()
+* [Converting from md to PDF, using Reportlab. Also part of multi-agent system](https://github.com/JustLater/convertMD_to_PDF/tree/main)
 * [Example work with Mls. (A sentiment analysis pipeline for Russian-language reviews was developed, including text preprocessing (lemmatization, stop-word removal) and TF-IDF vectorization. A comparative evaluation of classical ML models (Logistic Regression, SVC, Random Forest, Naive Bayes) was conducted.)](https://colab.research.google.com/drive/12FmfcT5iV7_9y4wQxhZ5w9iprssEm-3B?usp=sharing)
 * [Self-made "Hollow Knight" on C++. Textures and sound were taken from original source](https://github.com/JustLater/HollowKnight)
